@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-List</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="flex justify-center p-5 gap-5 bg-gray-200">
+        <input id="taskInput" type="text" maxlength="50" placeholder="New Task" class="font-['Patrick_Hand'] text-sm rounded w-5/12 px-3 py-2 outline-none border-2 border-white focus:border-zinc-900 focus:ring-0">
+        <button id="addBtn" class="font-['Patrick_Hand'] text-sm bg-gray-500 p-3 rounded hover:bg-gray-400">Add Task</button>
+    </nav>
+    <div id="taskContainer" class="flex flex-col gap-3">
+    </div>
+    <script src="./script.js"></script>  
+</body>
+</html>
